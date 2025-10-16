@@ -1,0 +1,7 @@
+streamlit
+moviepy
+gtts
+google-api-python-client
+google-generativeai
+Pillow
+python-dotenv 

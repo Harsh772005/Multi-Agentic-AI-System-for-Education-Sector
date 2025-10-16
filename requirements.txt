@@ -1,0 +1,32 @@
+# Core Dependencies
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+
+# AI/ML Libraries
+google-generativeai>=0.3.0
+sentence-transformers>=2.2.2
+chromadb>=0.4.0
+huggingface-hub>=0.19.0
+
+# LangChain & LangGraph for Multi-Agent System
+langchain==0.3.7
+langchain-community==0.3.7
+langchain_google_genai==2.0.4
+langgraph==0.2.48
+
+# Search & Utilities
+duckduckgo_search==6.3.4
+requests>=2.31.0
+
+# Document Processing
+PyPDF2>=3.0.0
+
+# Text-to-Speech
+gtts>=2.4.0
+
+# Video Generation
+moviepy>=1.0.3
+
+# Additional Utilities
+typing-extensions>=4.8.0
+pydantic>=2.0.0
